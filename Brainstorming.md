@@ -8,5 +8,7 @@ To encourage engagement, community calls will begin with a ~10 minute demo on an
 - the standard ASDF metadata
 - versions in ASDF
 - jsonschema and ASDF
+- serialization of astropy objects - models, ...
+- Generalized World Coordinate System (GWCS) and serializing GWCS objects
 
 As topics are covered, demonstration/discussion materials will be added to this repo.
