@@ -10,5 +10,6 @@ To encourage engagement, community calls will begin with a ~10 minute demo on an
 - jsonschema and ASDF
 - serialization of astropy objects - models, ...
 - Generalized World Coordinate System (GWCS) and serializing GWCS objects
+- best practices for deduplicating data (memoryviews?)
 
 As topics are covered, demonstration/discussion materials will be added to this repo.
